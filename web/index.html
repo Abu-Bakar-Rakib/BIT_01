@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIT 01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;800&family=Rajdhani:wght@400;600&family=JetBrains+Mono:wght@400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<canvas id="demon"></canvas>
+<div class="scan"></div>
+<div id="caption" aria-live="polite"></div>
+
+<header id="top">
+  <div class="brand">B<span>·</span>I<span>·</span>T<span> </span>0<span>·</span>1</div>
+  <div id="status" class="pill idle">OFFLINE</div>
+  <div class="meta"><span id="model">—</span><span id="clock"></span></div>
+</header>
+
+<aside id="chat" class="panel">
+  <div class="ph">TRANSCRIPT <button id="reset" title="Forget conversation">⟲</button></div>
+  <div id="log"></div>
+</aside>
+
+<aside id="vis" class="panel">
+  <div class="ph">VISIONS <span id="activity"></span></div>
+  <div id="cards"></div>
+</aside>
+
+<footer id="bar">
+  <select id="lang" title="Speech language">
+    <option value="en-US">EN</option><option value="bn-BD">বাংলা</option>
+  </select>
+  <button id="mic" title="Talk (hold Space)"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z"/></svg></button>
+  <input id="txt" placeholder="Speak, or type a command…  (hold Space to talk · Esc to silence)" autocomplete="off">
+  <button id="send">➤</button>
+  <select id="mode" title="How you talk to BIT 01"><option value="ptt">PUSH-TO-TALK</option><option value="wake">WAKE WORD</option><option value="live">LIVE</option></select>
+  <label class="tg" title="Spoken replies"><input type="checkbox" id="speak" checked><span>VOICE</span></label>
+  <label class="tg" title="Show transcript and typing"><input type="checkbox" id="textmode"><span>TEXT</span></label>
+  <span id="hint"></span>
+</footer>
+
+<div id="boot"><div>AWAKEN BIT 01</div><small>click anywhere — enables microphone &amp; audio</small></div>
+
+<script src="/static/vendor/marked.min.js"></script>
+<script src="/static/vendor/purify.min.js"></script>
+<script src="/static/vendor/katex/katex.min.js"></script>
+<script src="/static/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="/static/vendor/chart.umd.js"></script>
+<script src="/static/bit01.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
